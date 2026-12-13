@@ -1,0 +1,6 @@
+{
+  "name": "UN CONGRESS — Global Diplomacy & Digital Congress",
+  "description": "Independent international digital congress platform headquartered in Kigali, Rwanda, uniting nations, delegates, and policymakers through multilateral dialogue, resolution voting, and diplomatic education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
